@@ -1,1 +1,2 @@
 * [[Custom Fields Matching|Custom Fields Matching]]: Explains how the extension matches input fields to determine which custom field to use.
+* [[Keyboard Shortcuts|Keyboard Shortcuts]]: Explains how to set and use the extension using keyboard shortcuts.
