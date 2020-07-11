@@ -1,1 +1,1 @@
-* [Plain HTML](https://fakefiller.github.io/form-filler/test_pages/plain.html)
+* [Plain HTML](https://fakefiller.github.io/fake-filler-extension/test_pages/plain.html)
