@@ -1,2 +1,2 @@
-* [[Custom Fields Matching|Custom Fields Matching]]: Explains how the extension matches input fields to determine which custom field to use.
+* [[Customization using Profiles and Custom Fields|Customization using Profiles and Custom Fields]]: Learn how to customize Fake Filler.
 * [[Keyboard Shortcuts|Keyboard Shortcuts]]: Explains how to set and use the extension using keyboard shortcuts.
