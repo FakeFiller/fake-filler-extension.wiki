@@ -17,7 +17,7 @@ Basically, any partial match in the attributes underlined:
 When creating custom fields, and deciding what to put in the Match field, please note that:
 
 * The fields are matched based on the order of the custom fields. Therefore, you should order your custom fields so that the most specific ones are at the top while the most generic ones are at the bottom.
-* All punctuation are removed before being matched (e.g. user_name will become username). Therefore, if you have `<input type="text" name="user[1].first_name" />` as the input field, the extension will convert the name to `userfirstname`
+* All punctuation is removed before being matched (e.g. user_name will become username). Therefore, if you have `<input type="text" name="user[1].first_name" />` as the input field, the extension will convert the name to `userfirstname`
 * Attributes take precedence over any configuration and may override it in some cases, so `<input type="tel" name="first_name" />` will fill in a telephone - not a first name.
 
 The following tables describes the input types and the custom fields you can create to match those types:
