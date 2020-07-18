@@ -1,4 +1,4 @@
-**Please see the [[Customization using Profiles and Custom Fields|Customization using Profiles and Custom Fields]] page for a more up-to-date guide on custom fields.**
+**Please see the [[Customization using Custom Fields and Profiles|Customization using Custom Fields and Profiles]] page for a more up-to-date guide on custom fields.**
 
 Fake Filler can use the ID, NAME, CLASS, and PLACEHOLDER values of an input field in addition to the label text to determine its data type. You can determine what the extension will use to match input fields by changing the settings in the General section of the options page. You can adjust the search phrases in the Match field to tweak how Fake Filler determines the correct data type.
 
