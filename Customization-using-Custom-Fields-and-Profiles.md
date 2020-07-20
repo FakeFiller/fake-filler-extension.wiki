@@ -1,5 +1,5 @@
 
-While Fake Filler comes with sensible defaults for most common use cases, you can customize the settings for your requirements. The two ways you can customize Fake Filler is through custom fields and profiles.
+While Fake Filler comes with sensible defaults for most common use cases, you can customize the settings for your requirements. The two ways you can customize Fake Filler is through custom fields and profiles (coming soon in the Pro version of the extension).
 
 # Custom Fields
 
@@ -42,3 +42,5 @@ Profiles can be created from the Custom Fields page. A profile must have a regul
 ![image](https://user-images.githubusercontent.com/127227/87861153-81f27900-c911-11ea-8443-94f6d609e733.png)
 
 If more than one profile matches the URL of the current tab, then the first one will be used.
+
+Profiles will be available in the Pro version of the extension, which will be launched soon.
