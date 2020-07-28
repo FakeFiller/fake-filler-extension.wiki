@@ -20,7 +20,7 @@ When creating custom fields, and deciding what to put in the Match field, please
 * All punctuation is removed before being matched (e.g. user_name will become username). Therefore, if you have `<input type="text" name="user[1].first_name" />` as the input field, the extension will convert the name to `userfirstname`
 * Attributes take precedence over any configuration and may override it in some cases, so `<input type="tel" name="first_name" />` will fill in a telephone - not a first name.
 
-The following tables describes the input types and the custom fields you can create to match those types:
+The following table describes the input types and the custom fields you can create to match those types:
 
 | Input Type | Custom Field Types |
 |-|-|
