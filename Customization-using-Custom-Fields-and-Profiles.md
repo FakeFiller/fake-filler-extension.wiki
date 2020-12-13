@@ -43,4 +43,4 @@ Profiles can be created from the Custom Fields page. A profile must have a regul
 
 If more than one profile matches the URL of the current tab, then the first one will be used.
 
-Profiles will be available in the Pro version of the extension, which will be launched soon.
+Profiles are available in the Pro version of the extension.
